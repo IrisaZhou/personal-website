@@ -70,6 +70,66 @@ _styles: >
 
 <hr class="paper-divider" />
 
+<!-- ══════════════════════════════════════════════════════════════════
+     Paper 2 — From Researchers to Entrepreneurs: AI and the Reallocation of Talent
+     Figure:  place your image at  assets/img/papers/ai-figure.png
+     ══════════════════════════════════════════════════════════════════ -->
+
+<div class="paper-row">
+  <div class="paper-figure">
+    <img
+      src="/assets/img/papers/ai-figure.png"
+      alt="From Researchers to Entrepreneurs figure"
+      data-zoomable
+      style="width:210px; height:150px; object-fit:cover; border-radius:4px; cursor:zoom-in;"
+    />
+  </div>
+  <div class="paper-info">
+    <p class="paper-title">
+      From Researchers to Entrepreneurs: AI and the Reallocation of Talent
+    </p>
+    <p class="paper-authors">
+      <em>with <a href="https://ziqingyan.com/" target="_blank">Ziqing Yan</a> and <a href="https://yanranecon.github.io/" target="_blank">Yanran Guo</a></em>
+    </p>
+    <p class="paper-meta">Updated Draft: Nov 2026</p>
+    <details class="paper-abstract">
+      <summary>Abstract</summary>
+      <div class="abstract-body">
+        While a growing literature studies how artificial intelligence (AI)
+        affects labor markets, much less is known about its impact on
+        entrepreneurial entry. Using detailed individual-level employment
+        histories from U.S. LinkedIn profiles provided by Revelio Labs, we
+        examine how AI exposure affects individuals' decisions to become
+        entrepreneurs following the release of ChatGPT. Exploiting variation in
+        pre-ChatGPT industry AI exposure, we find that AI increases
+        entrepreneurial entry among researchers, with no detectable response
+        among non-researchers. Among researchers, the entry response exhibits a
+        hump-shaped pattern across research experience, peaking at intermediate
+        career stages. To understand these findings, we develop a model that
+        reproduces both empirical patterns and examines the productivity
+        implications of the resulting reallocation of research talent. The model
+        shows that the productivity cost of losing a researcher varies over the
+        career and can be lowest at intermediate experience levels. We further
+        show that while AI-induced entrepreneurial entry increases innovation in
+        the short run, its contribution to longer-run aggregate productivity can
+        be positive or negative. These findings highlight the importance of
+        understanding not only how AI affects entrepreneurial entry, but also
+        which workers it draws from incumbent firms into entrepreneurship.
+      </div>
+    </details>
+    <div class="paper-links">
+      <em>Updated draft available upon request.</em>
+    </div>
+  </div>
+</div>
+
+<hr class="paper-divider" />
+
+<!-- ══════════════════════════════════════════════════════════════════
+     Paper 3 — Searching in the Housing Market
+     Figure:  place your image at  assets/img/papers/housing-figure.png
+     ══════════════════════════════════════════════════════════════════ -->
+
 <div class="paper-row">
   <div class="paper-figure">
     <img
@@ -110,59 +170,6 @@ _styles: >
         class="paper-btn"
         >PDF</a
       >
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════════════
-     Paper 2 — From Researchers to Entrepreneurs: AI and the Reallocation of Talent
-     Figure:  place your image at  assets/img/papers/ai-figure.png
-     ══════════════════════════════════════════════════════════════════ -->
-
-<hr class="paper-divider" />
-
-<!-- ══════════════════════════════════════════════════════════════════
-     Paper 3 — Searching in the Housing Market
-     Figure:  place your image at  assets/img/papers/housing-figure.png
-     ══════════════════════════════════════════════════════════════════ -->
-
-<div class="paper-row">
-  <div class="paper-figure">
-    <img
-      src="/assets/img/papers/ai-figure.png"
-      alt="From Researchers to Entrepreneurs figure"
-      data-zoomable
-      style="width:210px; height:150px; object-fit:cover; border-radius:4px; cursor:zoom-in;"
-    />
-  </div>
-  <div class="paper-info">
-    <p class="paper-title">
-      From Researchers to Entrepreneurs: AI and the Reallocation of Talent
-    </p>
-    <p class="paper-authors">
-      <em>with <a href="https://ziqingyan.com/" target="_blank">Ziqing Yan</a> and <a href="https://yanranecon.github.io/" target="_blank">Yanran Guo</a></em>
-    </p>
-    <p class="paper-meta">Updated Draft: May 2026</p>
-    <details class="paper-abstract">
-      <summary>Abstract</summary>
-      <div class="abstract-body">
-        Artificial Intelligence (AI) is reshaping returns to human capital. This
-        paper examines how AI affects the value of work experience in
-        entrepreneurship. Using employment histories from public LinkedIn
-        profiles (2007–2019), we exploit industry-level variation in AI exposure
-        following the diffusion of neural networks and ImageNet after 2012. We
-        find that both the share of founders and researchers increased, but entry
-        gains were concentrated among more-experienced workers, especially those
-        with research backgrounds. To understand the mechanism behind AI's impact
-        on the labor market, we develop a directed search model with occupational
-        choice, multidimensional skills, and stochastic human capital investment.
-        The model shows that AI shocks increase the productivity premium for
-        researchers, shifting entrepreneurship toward more experienced
-        individuals.
-      </div>
-    </details>
-    <div class="paper-links">
-      <em>Significantly Updated Draft Coming Very Soon!</em>
     </div>
   </div>
 </div>
