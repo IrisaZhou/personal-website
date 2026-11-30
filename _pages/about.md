@@ -47,6 +47,7 @@ Beyond my core research, I also enjoy developing tools and workflows to increase
 
 - **AI Workflow Optimization:** [Saving Tokens in My Process →](/code-agent/saving-tokens/) _(Updated Sept 2)_
 - **Interactive Intermediate Macroeconomics:**
+  - [Explore the McCall Search Model with Job Separation Interactively →]({{ "/assets/marimo/e402/mccall_model_separation/" | relative_url }}) _(Updated Nov 30)_
   - [Explore the McCall Search Model Interactively →]({{ "/assets/marimo/e402/mccall_model/" | relative_url }}) _(Updated Nov 16)_
   - [Explore Schelling’s Segregation Model Interactively →]({{ "/assets/marimo/e402/schelling/" | relative_url }}) _(Updated Nov 7)_
   - [Explore the New Keynesian Model Interactively →]({{ "/assets/marimo/e402/new_keynesian/" | relative_url }}) _(Updated Oct 20)_
